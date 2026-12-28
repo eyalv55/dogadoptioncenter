@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102187654169",
+    "project_id": "dogadoptioncentereyal",
+    "storage_bucket": "dogadoptioncentereyal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102187654169:android:155a494b2d63d46ce3de88",
+        "android_client_info": {
+          "package_name": "com.example.dogadoptioncenter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRIrMjXmM_b-KlDllDPXUGXh5DS9LrN4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
